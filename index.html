@@ -4,15 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Aldi Ramadhan — System Administration &amp; IT Support</title>
-    <meta name="description" content="Portofolio Profesional Aldi Ramadhan - IT Support, Administrasi Server, Jaringan, Keamanan TI, dan Kontrol Sistem.">
+    <meta name="description" content="Portofolio Profesional Aldi Ramadhan - IT Support, Server Administration, Networking, IT Security, dan System Control.">
 
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230f172a'/><path d='M26 34 L48 50 L26 66' stroke='%233b82f6' stroke-width='10' stroke-linecap='round' stroke-linejoin='round' fill='none'/><line x1='54' y1='66' x2='76' y2='66' stroke='%23ffffff' stroke-width='10' stroke-linecap='round'/></svg>">
-    
-    <!-- Google Fonts: DM Sans (Santai & Bersih) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%231c1917'/><path d='M26 34 L48 50 L26 66' stroke='%233b82f6' stroke-width='10' stroke-linecap='round' stroke-linejoin='round' fill='none'/><line x1='54' y1='66' x2='76' y2='66' stroke='%23ffffff' stroke-width='10' stroke-linecap='round'/></svg>">
+
+    <!-- Google Fonts: Plus Jakarta Sans (Santai, Hangat & Clean) + JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-    
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -20,37 +20,44 @@
             theme: {
                 extend: {
                     fontFamily: {
-                        sans: ['DM Sans', 'sans-serif'],
-                        mono: ['IBM Plex Mono', 'monospace'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        mono: ['"JetBrains Mono"', 'monospace'],
                     }
                 }
             }
         }
     </script>
-    <!-- Pengaman agar tidak ada gap/geser ke kanan di HP -->
     <style>
         html, body {
             overflow-x: hidden;
             width: 100%;
         }
+        .cmd {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.72rem;
+            color: #44403c;
+            background-color: #f5f5f4;
+            padding: 0.1rem 0.35rem;
+            border-radius: 0.375rem;
+        }
     </style>
 </head>
-<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-slate-900 selection:text-white">
+<body class="bg-[#FAF9F7] text-stone-700 font-sans antialiased selection:bg-stone-900 selection:text-white">
 
     <!-- Navbar -->
-    <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-200">
+    <header class="sticky top-0 z-40 bg-[#FAF9F7]/85 backdrop-blur-md border-b border-stone-200/70">
         <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
-            <a href="#" class="font-bold text-slate-900 tracking-tight text-lg">
-                ALDI RAMADHAN<span class="text-blue-600">.</span>
+            <a href="#" class="font-bold text-stone-900 tracking-tight text-base sm:text-lg">
+                Aldi Ramadhan<span class="text-blue-600">.</span>
             </a>
-            <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
-                <a href="#tentang" class="hover:text-slate-900 transition">Profil</a>
-                <a href="#keahlian" class="hover:text-slate-900 transition">Keahlian</a>
-                <a href="#proyek" class="hover:text-slate-900 transition">Proyek &amp; Infrastruktur</a>
-                <a href="#sertifikasi" class="hover:text-slate-900 transition">Sertifikasi</a>
-                <a href="#pengalaman" class="hover:text-slate-900 transition">Pengalaman</a>
+            <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-stone-500">
+                <a href="#tentang" class="hover:text-stone-900 transition">Profil</a>
+                <a href="#keahlian" class="hover:text-stone-900 transition">Keahlian</a>
+                <a href="#proyek" class="hover:text-stone-900 transition">Proyek &amp; Lab</a>
+                <a href="#sertifikasi" class="hover:text-stone-900 transition">Sertifikasi</a>
+                <a href="#pengalaman" class="hover:text-stone-900 transition">Pengalaman</a>
             </nav>
-            <a href="#kontak" class="text-xs font-semibold bg-slate-900 text-white px-4 py-2 rounded-md hover:bg-slate-800 transition">
+            <a href="#kontak" class="text-xs font-medium bg-stone-900 text-white px-4 py-2 rounded-full hover:bg-stone-800 transition">
                 Hubungi Saya
             </a>
         </div>
@@ -59,27 +66,27 @@
     <main class="max-w-5xl mx-auto px-6">
 
         <!-- Hero / Tentang Saya -->
-        <section id="tentang" class="py-16 md:py-24 border-b border-slate-200">
-            <div class="grid grid-cols-1 md:grid-cols-12 gap-10 items-center">
+        <section id="tentang" class="py-16 md:py-24 border-b border-stone-200/70">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-12 items-center">
                 <div class="md:col-span-8 min-w-0 space-y-5">
-                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-200/70 text-slate-700 text-xs font-medium">
-                        <span class="w-2 h-2 rounded-full bg-emerald-600"></span>
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-stone-200/80 shadow-[0_1px_4px_rgba(0,0,0,0.03)] text-stone-600 text-xs font-medium">
+                        <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
                         IT Support • System Administration • IT Infrastructure
                     </div>
-                    <h1 class="text-3xl md:text-5xl font-bold text-slate-900 tracking-tight leading-tight">
+                    <h1 class="text-3xl md:text-[2.75rem] font-bold text-stone-900 tracking-tight leading-[1.18]">
                         Menjaga keandalan infrastruktur, jaringan, dan sistem operasional.
                     </h1>
-                    <p class="text-slate-600 leading-relaxed text-base">
-                        Lulusan baru (<em>fresh graduate</em>) <strong>S1 Sistem Informasi Universitas Pamulang (IPK 3.58)</strong> berlatar belakang <strong>SMK Teknik Komputer dan Jaringan (TKJ)</strong> yang antusias memulai karier di bidang IT Infrastructure, System Administration, IT Support, dan IT Audit Support.
+                    <p class="text-stone-600 leading-relaxed text-[15px] md:text-base">
+                        Lulusan baru (<em>fresh graduate</em>) <strong class="font-semibold text-stone-800">S1 Sistem Informasi Universitas Pamulang (IPK 3.58)</strong> berlatar belakang <strong class="font-semibold text-stone-800">SMK Teknik Komputer dan Jaringan (TKJ)</strong> yang antusias memulai karier di bidang IT Infrastructure, System Administration, IT Support, dan IT Audit Support.
                     </p>
-                    <p class="text-slate-600 leading-relaxed text-base">
-                        Aktif mengasah kompetensi melalui praktik <em>home lab</em> berbasis <strong>VirtualBox &amp; VMware</strong> pada <strong>Windows Server 2019</strong> (AD DS, GPO, DHCP, SMB) dan <strong>Linux Ubuntu 26.04.1 LTS</strong> (manajemen akses CLI, analisis <em>syslog</em>, <em>backup</em> otomatis, UFW Firewall, <em>remote</em> SSH), dilengkapi pembuatan aplikasi web operasional serta dokumentasi teknis terstruktur untuk mendukung keandalan, keamanan, dan <em>troubleshooting</em> sistem.
+                    <p class="text-stone-600 leading-relaxed text-[15px] md:text-base">
+                        Aktif mengasah kompetensi melalui praktik <em>home lab</em> berbasis <strong class="font-semibold text-stone-800">VirtualBox &amp; VMware</strong> pada <strong class="font-semibold text-stone-800">Windows Server 2019</strong> (AD DS, GPO, DHCP, SMB) dan <strong class="font-semibold text-stone-800">Linux Ubuntu 26.04.1 LTS</strong> (<em>CLI access control</em>, <em>syslog analysis</em>, <em>automated backup</em>, UFW Firewall, <em>remote SSH</em>), dilengkapi pengembangan <em>operational web app</em> serta <em>technical documentation</em> terstruktur untuk mendukung keandalan, keamanan, dan <em>troubleshooting</em> sistem.
                     </p>
                     <div class="pt-2 flex flex-wrap gap-3">
-                        <a href="#proyek" class="bg-blue-600 text-white text-sm font-semibold px-5 py-2.5 rounded-md hover:bg-blue-700 transition">
-                            Lihat Bukti Praktik &amp; Proyek
+                        <a href="#proyek" class="bg-blue-600 text-white text-sm font-medium px-5 py-2.5 rounded-xl hover:bg-blue-700 shadow-sm shadow-blue-600/15 transition">
+                            Lihat Proyek &amp; Lab
                         </a>
-                        <a href="cv-aldi.pdf" target="_blank" class="bg-white border border-slate-300 text-slate-700 text-sm font-semibold px-5 py-2.5 rounded-md hover:bg-slate-100 transition">
+                        <a href="cv-aldi.pdf" target="_blank" class="bg-white border border-stone-200 text-stone-700 text-sm font-medium px-5 py-2.5 rounded-xl hover:bg-stone-100/70 hover:border-stone-300 transition">
                             Unduh CV (PDF)
                         </a>
                     </div>
@@ -87,258 +94,330 @@
 
                 <!-- Foto Profil -->
                 <div class="md:col-span-4 min-w-0">
-                    <div class="aspect-[4/5] rounded-xl overflow-hidden bg-slate-200 border border-slate-300 shadow-sm relative">
-                        <img src="aldi.jpeg" alt="Aldi Ramadhan" 
+                    <div class="aspect-[4/5] rounded-2xl overflow-hidden bg-stone-200 border border-stone-200/80 shadow-[0_12px_32px_-12px_rgba(0,0,0,0.12)] relative">
+                        <img src="aldi.jpeg" alt="Aldi Ramadhan"
                              class="w-full h-full object-cover"
-                             onerror="this.src='https://placehold.co/600x750/e2e8f0/475569?text=Foto+Profil+(aldi.jpeg)'">
+                             onerror="this.src='https://placehold.co/600x750/e7e5e4/57534e?text=Foto+Profil+(aldi.jpeg)'">
                     </div>
                 </div>
             </div>
         </section>
 
         <!-- Keahlian Teknis -->
-        <section id="keahlian" class="py-16 border-b border-slate-200">
+        <section id="keahlian" class="py-16 md:py-20 border-b border-stone-200/70">
             <div class="mb-10">
-                <p class="text-xs uppercase tracking-wider text-blue-600 font-semibold">Kompetensi Teknis</p>
-                <h2 class="text-2xl font-bold text-slate-900 mt-1">Keahlian &amp; Fokus Teknis</h2>
+                <p class="text-xs font-semibold text-blue-600 tracking-wide uppercase">Technical Skills</p>
+                <h2 class="text-2xl font-bold text-stone-900 mt-1 tracking-tight">Keahlian &amp; Fokus Teknis</h2>
             </div>
 
             <div class="grid md:grid-cols-3 gap-6">
-                <div class="bg-white p-6 rounded-lg border border-slate-200">
-                    <h3 class="font-semibold text-slate-900 text-base mb-3">Server &amp; Virtualisasi</h3>
-                    <ul class="space-y-2 text-sm text-slate-600 list-disc pl-4 marker:text-slate-400">
-                        <li>Windows Server 2019 (AD DS, OU, GPO)</li>
-                        <li>DHCP Server &amp; SMB File Sharing</li>
-                        <li>Linux Ubuntu 26.04.1 LTS (CLI &amp; SSH)</li>
-                        <li>Access Control (Chmod), Syslog &amp; Backup (Tar/Cron)</li>
-                        <li>Oracle VM VirtualBox &amp; VMware</li>
+                <div class="bg-white p-6 sm:p-7 rounded-2xl border border-stone-200/75 shadow-[0_2px_12px_-4px_rgba(0,0,0,0.04)] hover:border-stone-300/80 transition">
+                    <div class="flex items-center gap-2.5 mb-4">
+                        <span class="w-2 h-2 rounded-full bg-blue-500"></span>
+                        <h3 class="font-semibold text-stone-900 text-[15px]">Server &amp; Virtualization</h3>
+                    </div>
+                    <ul class="space-y-2.5 text-sm text-stone-600 leading-relaxed">
+                        <li class="flex gap-2.5"><span class="text-stone-300 select-none">–</span><span>Windows Server 2019 (AD DS, OU, GPO)</span></li>
+                        <li class="flex gap-2.5"><span class="text-stone-300 select-none">–</span><span>DHCP Server &amp; SMB File Sharing</span></li>
+                        <li class="flex gap-2.5"><span class="text-stone-300 select-none">–</span><span>Linux Ubuntu 26.04.1 LTS (CLI &amp; SSH)</span></li>
+                        <li class="flex gap-2.5"><span class="text-stone-300 select-none">–</span><span>Access Control (Chmod), Syslog &amp; Backup (Tar/Cron)</span></li>
+                        <li class="flex gap-2.5"><span class="text-stone-300 select-none">–</span><span>Oracle VM VirtualBox &amp; VMware</span></li>
                     </ul>
                 </div>
 
-                <div class="bg-white p-6 rounded-lg border border-slate-200">
-                    <h3 class="font-semibold text-slate-900 text-base mb-3">Jaringan, Keamanan &amp; Endpoint</h3>
-                    <ul class="space-y-2 text-sm text-slate-600 list-disc pl-4 marker:text-slate-400">
-                        <li>Administrasi LAN / WLAN &amp; IPv4</li>
-                        <li>Firewall (Windows &amp; Linux UFW) &amp; Keamanan Dasar TI</li>
-                        <li>Software Deployment (ODT &amp; Batch Script)</li>
-                        <li>Troubleshooting Hardware &amp; OS</li>
-                        <li>Instalasi &amp; Konfigurasi Windows 10/11</li>
+                <div class="bg-white p-6 sm:p-7 rounded-2xl border border-stone-200/75 shadow-[0_2px_12px_-4px_rgba(0,0,0,0.04)] hover:border-stone-300/80 transition">
+                    <div class="flex items-center gap-2.5 mb-4">
+                        <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                        <h3 class="font-semibold text-stone-900 text-[15px]">Networking, Security &amp; Endpoint</h3>
+                    </div>
+                    <ul class="space-y-2.5 text-sm text-stone-600 leading-relaxed">
+                        <li class="flex gap-2.5"><span class="text-stone-300 select-none">–</span><span>LAN / WLAN Administration &amp; IPv4</span></li>
+                        <li class="flex gap-2.5"><span class="text-stone-300 select-none">–</span><span>Firewall (Windows &amp; Linux UFW) &amp; IT Security Basics</span></li>
+                        <li class="flex gap-2.5"><span class="text-stone-300 select-none">–</span><span>Software Deployment (ODT &amp; Batch Script)</span></li>
+                        <li class="flex gap-2.5"><span class="text-stone-300 select-none">–</span><span>Hardware &amp; OS Troubleshooting</span></li>
+                        <li class="flex gap-2.5"><span class="text-stone-300 select-none">–</span><span>Windows 10/11 Installation &amp; Configuration</span></li>
                     </ul>
                 </div>
 
-                <div class="bg-white p-6 rounded-lg border border-slate-200">
-                    <h3 class="font-semibold text-slate-900 text-base mb-3">Sistem, Dokumentasi &amp; Dukungan</h3>
-                    <ul class="space-y-2 text-sm text-slate-600 list-disc pl-4 marker:text-slate-400">
-                        <li>Deployment Web Hosting &amp; Domain</li>
-                        <li>Administrasi Database (MySQL)</li>
-                        <li>IT Helpdesk &amp; Application Support</li>
-                        <li>Event Viewer, System Diagnostics &amp; Analisis Log</li>
-                        <li>Dokumentasi Teknis Terstruktur &amp; Koordinasi Tim</li>
+                <div class="bg-white p-6 sm:p-7 rounded-2xl border border-stone-200/75 shadow-[0_2px_12px_-4px_rgba(0,0,0,0.04)] hover:border-stone-300/80 transition">
+                    <div class="flex items-center gap-2.5 mb-4">
+                        <span class="w-2 h-2 rounded-full bg-amber-500"></span>
+                        <h3 class="font-semibold text-stone-900 text-[15px]">Systems, Docs &amp; Support</h3>
+                    </div>
+                    <ul class="space-y-2.5 text-sm text-stone-600 leading-relaxed">
+                        <li class="flex gap-2.5"><span class="text-stone-300 select-none">–</span><span>Web Hosting &amp; Domain Deployment</span></li>
+                        <li class="flex gap-2.5"><span class="text-stone-300 select-none">–</span><span>Database Administration (MySQL)</span></li>
+                        <li class="flex gap-2.5"><span class="text-stone-300 select-none">–</span><span>IT Helpdesk &amp; Application Support</span></li>
+                        <li class="flex gap-2.5"><span class="text-stone-300 select-none">–</span><span>Event Viewer, System Diagnostics &amp; Log Analysis</span></li>
+                        <li class="flex gap-2.5"><span class="text-stone-300 select-none">–</span><span>Technical Documentation &amp; Team Coordination</span></li>
                     </ul>
                 </div>
             </div>
         </section>
 
         <!-- Proyek Sistem & Bukti Infrastruktur -->
-        <section id="proyek" class="py-16 border-b border-slate-200">
+        <section id="proyek" class="py-16 md:py-20 border-b border-stone-200/70">
             <div class="mb-10">
-                <p class="text-xs uppercase tracking-wider text-blue-600 font-semibold">Portofolio Teknis</p>
-                <h2 class="text-2xl font-bold text-slate-900 mt-1">Implementasi Sistem &amp; Laboratorium Infrastruktur</h2>
-                <p class="text-sm text-slate-500 mt-1">Klik pada gambar untuk memperbesar tampilan layar penuh.</p>
+                <p class="text-xs font-semibold text-blue-600 tracking-wide uppercase">Technical Portfolio</p>
+                <h2 class="text-2xl font-bold text-stone-900 mt-1 tracking-tight">Implementasi Sistem &amp; Infrastructure Lab</h2>
+                <p class="text-sm text-stone-500 mt-1.5">Klik pada gambar proyek atau sertifikat untuk melihat tampilan penuh.</p>
             </div>
 
             <!-- Bagian A: Proyek Sistem Web -->
-            <h3 class="text-xs uppercase tracking-wider text-slate-500 font-semibold mb-4">A. Pengembangan &amp; Implementasi Sistem Operasional</h3>
-            <div class="grid md:grid-cols-2 gap-6 mb-12">
+            <div class="flex items-center gap-3 mb-5">
+                <h3 class="text-xs font-semibold uppercase tracking-wider text-stone-500">A. Operational System Deployment</h3>
+                <span class="flex-1 h-px bg-stone-200/70"></span>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6 mb-14">
 
                 <!-- Project 1: Tuan Dimsum -->
-                <article class="bg-white rounded-lg border border-slate-200 overflow-hidden flex flex-col">
-                    <div class="aspect-video bg-slate-100 border-b border-slate-200 overflow-hidden cursor-pointer group" onclick="openLightbox('tuan-dimsum.png', 'Dashboard Web POS & Inventori Tuan Dimsum')">
-                        <img src="tuan-dimsum.png" alt="Web POS Tuan Dimsum" 
-                             class="w-full h-full object-cover group-hover:scale-[1.02] transition duration-300"
-                             onerror="this.src='https://placehold.co/800x450/f1f5f9/475569?text=Screenshot+Tuan+Dimsum+(tuan-dimsum.png)'">
+                <article class="bg-white rounded-2xl border border-stone-200/75 shadow-[0_2px_12px_-4px_rgba(0,0,0,0.04)] hover:shadow-[0_12px_28px_-10px_rgba(0,0,0,0.08)] hover:border-stone-300/80 transition-all duration-300 overflow-hidden flex flex-col">
+                    <div class="aspect-video bg-stone-100 border-b border-stone-100 overflow-hidden cursor-pointer group" onclick="openLightbox('tuan-dimsum.png', 'Dashboard Web POS & Inventory Tuan Dimsum')">
+                        <img src="tuan-dimsum.png" alt="Web POS Tuan Dimsum"
+                             class="w-full h-full object-cover group-hover:scale-[1.03] transition duration-500"
+                             onerror="this.src='https://placehold.co/800x450/f5f5f4/57534e?text=Screenshot+Tuan+Dimsum+(tuan-dimsum.png)'">
                     </div>
-                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                    <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-5">
                         <div>
-                            <div class="flex items-center justify-between gap-2 mb-2">
-                                <span class="text-[11px] font-medium px-2.5 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">
-                                    LIVE &amp; AKTIF DIGUNAKAN
+                            <div class="flex items-center justify-between gap-2 mb-3">
+                                <span class="inline-flex items-center gap-1.5 text-[11px] font-medium px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+                                    Live in Production
                                 </span>
-                                <a href="https://dimsumnya.my.id" target="_blank" class="text-xs text-blue-600 hover:underline">
+                                <a href="https://dimsumnya.my.id" target="_blank" class="text-xs font-medium text-blue-600 hover:text-blue-700 hover:underline">
                                     dimsumnya.my.id ↗
                                 </a>
                             </div>
-                            <h4 class="text-lg font-bold text-slate-900">Web POS &amp; Manajemen Stok — Tuan Dimsum</h4>
-                            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
-                                Merancang, membangun, dan mengimplementasikan sistem kasir serta inventori berbasis web (Laravel Filament v3) untuk mendukung operasional harian karyawan secara <em>real-time</em>. Bertanggung jawab atas konfigurasi <em>deployment</em> ke <em>hosting</em>, pemeliharaan <em>database</em>, serta pendampingan teknis (<em>application support</em>) bagi staf kasir dalam memantau antrean pesanan, mencetak struk, mengawasi sisa stok <em>freezer</em> dan barang rusak, hingga memisahkan omset harian otomatis antara QRIS dan uang tunai di laci kasir.
+                            <h4 class="text-lg font-bold text-stone-900 leading-snug">Web POS &amp; Inventory Management — Tuan Dimsum</h4>
+                            <p class="text-sm text-stone-600 mt-2.5 leading-relaxed">
+                                Merancang, membangun, dan mengimplementasikan sistem POS serta <em>inventory</em> berbasis web (Laravel Filament v3) untuk mendukung operasional harian karyawan secara <em>real-time</em>. Mencakup konfigurasi <em>deployment</em> ke <em>hosting</em>, <em>database maintenance</em>, serta <em>application support</em> bagi staf kasir dalam memantau antrean pesanan, cetak struk, stok <em>freezer</em> dan barang rusak, hingga pemisahan omset otomatis antara QRIS dan tunai.
                             </p>
                         </div>
-                        <div class="pt-3 border-t border-slate-100 flex flex-wrap gap-2 text-xs text-slate-500">
-                            <span>Laravel Filament</span> • <span>Web Hosting</span> • <span>Application Support</span>
+                        <div class="pt-4 border-t border-stone-100 flex flex-wrap gap-2">
+                            <span class="text-[11px] font-medium text-stone-500 bg-stone-100/80 px-2.5 py-1 rounded-full">Laravel Filament</span>
+                            <span class="text-[11px] font-medium text-stone-500 bg-stone-100/80 px-2.5 py-1 rounded-full">Web Hosting</span>
+                            <span class="text-[11px] font-medium text-stone-500 bg-stone-100/80 px-2.5 py-1 rounded-full">Application Support</span>
                         </div>
                     </div>
                 </article>
 
                 <!-- Project 2: Kopi Nusa -->
-                <article class="bg-white rounded-lg border border-slate-200 overflow-hidden flex flex-col">
-                    <div class="aspect-video bg-slate-100 border-b border-slate-200 overflow-hidden cursor-pointer group" onclick="openLightbox('kopi-nusa.png', 'Dashboard Web POS Kopi Nusa (kopinusaan.my.id)')">
-                        <img src="kopi-nusa.png" alt="Web POS Kopi Nusa" 
-                             class="w-full h-full object-cover group-hover:scale-[1.02] transition duration-300"
-                             onerror="this.src='https://placehold.co/800x450/f1f5f9/475569?text=Screenshot+Kopi+Nusa+(kopi-nusa.png)'">
+                <article class="bg-white rounded-2xl border border-stone-200/75 shadow-[0_2px_12px_-4px_rgba(0,0,0,0.04)] hover:shadow-[0_12px_28px_-10px_rgba(0,0,0,0.08)] hover:border-stone-300/80 transition-all duration-300 overflow-hidden flex flex-col">
+                    <div class="aspect-video bg-stone-100 border-b border-stone-100 overflow-hidden cursor-pointer group" onclick="openLightbox('kopi-nusa.png', 'Dashboard Web POS Kopi Nusa (kopinusaan.my.id)')">
+                        <img src="kopi-nusa.png" alt="Web POS Kopi Nusa"
+                             class="w-full h-full object-cover group-hover:scale-[1.03] transition duration-500"
+                             onerror="this.src='https://placehold.co/800x450/f5f5f4/57534e?text=Screenshot+Kopi+Nusa+(kopi-nusa.png)'">
                     </div>
-                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                    <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-5">
                         <div>
-                            <div class="flex items-center justify-between gap-2 mb-2">
-                                <span class="text-[11px] font-medium px-2.5 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">
-                                    LIVE • 1.916+ TRANSAKSI
+                            <div class="flex items-center justify-between gap-2 mb-3">
+                                <span class="inline-flex items-center gap-1.5 text-[11px] font-medium px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+                                    Live • 1.916+ Transaksi
                                 </span>
-                                <a href="https://kopinusaan.my.id" target="_blank" class="text-xs text-blue-600 hover:underline">
+                                <a href="https://kopinusaan.my.id" target="_blank" class="text-xs font-medium text-blue-600 hover:text-blue-700 hover:underline">
                                     kopinusaan.my.id ↗
                                 </a>
                             </div>
-                            <h4 class="text-lg font-bold text-slate-900">Web Point of Sale (POS) — Kopi Nusa</h4>
-                            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
-                                Membangun aplikasi kasir berbasis web dan mengelola konfigurasi <em>domain</em> serta <em>web hosting</em> publik yang berjalan stabil menangani lebih dari <strong>1.916 transaksi operasional nyata</strong> (1.072 transaksi tunai dan 844 transaksi QRIS). Peran mencakup pengelolaan infrastruktur <em>hosting</em>, pemeliharaan fitur kasir baru dan <em>reset</em> harian, pemantauan produk terlaris, serta dukungan teknis langsung bagi staf kasir.
+                            <h4 class="text-lg font-bold text-stone-900 leading-snug">Web Point of Sale (POS) — Kopi Nusa</h4>
+                            <p class="text-sm text-stone-600 mt-2.5 leading-relaxed">
+                                Membangun aplikasi kasir berbasis web dan mengelola konfigurasi <em>domain</em> serta <em>public web hosting</em> yang berjalan stabil menangani lebih dari <strong class="font-semibold text-stone-800">1.916 transaksi operasional nyata</strong> (1.072 tunai dan 844 QRIS). Peran mencakup manajemen infrastruktur <em>hosting</em>, pemeliharaan fitur kasir dan <em>daily reset</em>, pemantauan produk terlaris, serta <em>technical support</em> langsung bagi staf kasir.
                             </p>
                         </div>
-                        <div class="pt-3 border-t border-slate-100 flex flex-wrap gap-2 text-xs text-slate-500">
-                            <span>PHP &amp; MySQL</span> • <span>Domain &amp; Hosting</span> • <span>POS System</span>
+                        <div class="pt-4 border-t border-stone-100 flex flex-wrap gap-2">
+                            <span class="text-[11px] font-medium text-stone-500 bg-stone-100/80 px-2.5 py-1 rounded-full">PHP &amp; MySQL</span>
+                            <span class="text-[11px] font-medium text-stone-500 bg-stone-100/80 px-2.5 py-1 rounded-full">Domain &amp; Hosting</span>
+                            <span class="text-[11px] font-medium text-stone-500 bg-stone-100/80 px-2.5 py-1 rounded-full">POS System</span>
                         </div>
                     </div>
                 </article>
 
                 <!-- Project 3: WebGudang Qupro -->
-                <article class="bg-white rounded-lg border border-slate-200 overflow-hidden md:col-span-2 grid grid-cols-1 md:grid-cols-12">
-                    <div class="md:col-span-5 min-w-0 aspect-video md:aspect-auto bg-slate-100 border-b md:border-b-0 md:border-r border-slate-200 overflow-hidden cursor-pointer group" onclick="openLightbox('webgudang-qupro.png', 'Dashboard Sistem Informasi Gudang & Donasi PT Qupro Manajemen Indonesia')">
-                        <img src="webgudang-qupro.png" alt="WebGudang Qupro" 
-                             class="w-full h-full object-cover group-hover:scale-[1.02] transition duration-300"
-                             onerror="this.src='https://placehold.co/800x500/f1f5f9/475569?text=Screenshot+WebGudang+Qupro+(webgudang-qupro.png)'">
+                <article class="bg-white rounded-2xl border border-stone-200/75 shadow-[0_2px_12px_-4px_rgba(0,0,0,0.04)] hover:shadow-[0_12px_28px_-10px_rgba(0,0,0,0.08)] hover:border-stone-300/80 transition-all duration-300 overflow-hidden md:col-span-2 grid grid-cols-1 md:grid-cols-12">
+                    <div class="md:col-span-5 min-w-0 aspect-video md:aspect-auto bg-stone-100 border-b md:border-b-0 md:border-r border-stone-100 overflow-hidden cursor-pointer group" onclick="openLightbox('webgudang-qupro.png', 'Dashboard Warehouse & Donation System PT Qupro Manajemen Indonesia')">
+                        <img src="webgudang-qupro.png" alt="WebGudang Qupro"
+                             class="w-full h-full object-cover group-hover:scale-[1.03] transition duration-500"
+                             onerror="this.src='https://placehold.co/800x500/f5f5f4/57534e?text=Screenshot+WebGudang+Qupro+(webgudang-qupro.png)'">
                     </div>
-                    <div class="md:col-span-7 min-w-0 p-6 flex flex-col justify-between space-y-4">
+                    <div class="md:col-span-7 min-w-0 p-6 sm:p-7 flex flex-col justify-between space-y-5">
                         <div>
-                            <div class="flex items-center gap-2 mb-2">
-                                <span class="text-[11px] font-medium px-2.5 py-0.5 rounded bg-slate-100 text-slate-700 border border-slate-300">
-                                    LOCAL SERVER
+                            <div class="flex items-center gap-2 mb-3">
+                                <span class="text-[11px] font-medium px-2.5 py-1 rounded-full bg-stone-100 text-stone-600">
+                                    Local Server
                                 </span>
                             </div>
-                            <h4 class="text-lg font-bold text-slate-900">Sistem Informasi Gudang &amp; Donasi — PT Qupro Manajemen Indonesia</h4>
-                            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
-                                Merancang dan membuat aplikasi sistem informasi berbasis web beserta struktur <em>database</em> pada <em>local server</em> untuk mendigitalisasi pengelolaan inventori gudang dan pencatatan donasi secara terstruktur. Dilengkapi fitur pemantauan arus keluar-masuk barang 30 hari terakhir, deteksi peringatan stok menipis (<em>warning stock</em>), pengelompokan distribusi barang, serta pencatatan riwayat aktivitas (<em>activity log</em>) antara Admin dan Supplier secara <em>real-time</em>.
+                            <h4 class="text-lg font-bold text-stone-900 leading-snug">Warehouse &amp; Donation Information System — PT Qupro Manajemen Indonesia</h4>
+                            <p class="text-sm text-stone-600 mt-2.5 leading-relaxed">
+                                Merancang dan membangun aplikasi sistem informasi berbasis web beserta struktur <em>database</em> pada <em>local server</em> untuk mendigitalisasi pengelolaan <em>warehouse inventory</em> dan pencatatan donasi secara terstruktur. Dilengkapi <em>monitoring</em> arus keluar-masuk barang 30 hari terakhir, notifikasi <em>warning stock</em>, pengelompokan distribusi, serta <em>real-time activity log</em> antara Admin dan Supplier.
                             </p>
                         </div>
-                        <div class="pt-3 border-t border-slate-100 flex flex-wrap gap-2 text-xs text-slate-500">
-                            <span>Local Server</span> • <span>Database Management</span> • <span>Inventory &amp; Log System</span>
+                        <div class="pt-4 border-t border-stone-100 flex flex-wrap gap-2">
+                            <span class="text-[11px] font-medium text-stone-500 bg-stone-100/80 px-2.5 py-1 rounded-full">Local Server</span>
+                            <span class="text-[11px] font-medium text-stone-500 bg-stone-100/80 px-2.5 py-1 rounded-full">Database Management</span>
+                            <span class="text-[11px] font-medium text-stone-500 bg-stone-100/80 px-2.5 py-1 rounded-full">Inventory &amp; Activity Log</span>
                         </div>
                     </div>
                 </article>
             </div>
 
             <!-- Bagian B: Arsitektur Lab Server, Jaringan & Dokumentasi GitHub -->
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
-                <div>
-                    <h3 class="text-xs uppercase tracking-wider text-slate-500 font-semibold">
-                        B. Laboratorium Infrastruktur Server &amp; Sistem Operasi (Home Lab Documentation)
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5">
+                <div class="flex items-center gap-3 flex-1">
+                    <h3 class="text-xs font-semibold uppercase tracking-wider text-stone-500">
+                        B. Server Infrastructure &amp; OS Home Lab
                     </h3>
+                    <span class="hidden sm:block flex-1 h-px bg-stone-200/70"></span>
                 </div>
-                <a href="https://github.com/JueViole-aldi?tab=repositories" target="_blank" class="inline-flex items-center gap-1.5 text-xs font-medium text-slate-700 hover:text-blue-600 transition">
+                <a href="https://github.com/JueViole-aldi?tab=repositories" target="_blank" class="inline-flex items-center gap-1.5 text-xs font-medium text-stone-600 hover:text-blue-600 transition shrink-0">
                     <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
-                    Profil GitHub (JueViole-aldi) ↗
+                    GitHub (JueViole-aldi) ↗
                 </a>
             </div>
 
-            <!-- 2 Kartu Dokumentasi Repository Utama (Dengan Rincian Lengkap) -->
+            <!-- 2 Kartu Dokumentasi Repository Utama (Clean Editorial Style) -->
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 
                 <!-- Repo 1: Windows Server 2019 & Win 10 Home Lab -->
-                <article class="min-w-0 bg-white rounded-lg border border-slate-200 p-5 sm:p-6 flex flex-col justify-between space-y-5">
-                    <div class="space-y-4">
-                        <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-2.5">
+                <article class="min-w-0 bg-white rounded-2xl border border-stone-200/75 shadow-[0_2px_12px_-4px_rgba(0,0,0,0.04)] hover:shadow-[0_12px_28px_-10px_rgba(0,0,0,0.08)] hover:border-stone-300/80 transition-all duration-300 p-6 sm:p-7 flex flex-col justify-between">
+                    <div>
+                        <!-- Header Card -->
+                        <div class="flex items-center justify-between gap-3 mb-4">
                             <div class="flex items-center gap-3 min-w-0">
-                                <div class="w-10 h-10 rounded-lg bg-slate-900 text-white flex items-center justify-center font-mono text-sm font-bold flex-shrink-0">
+                                <div class="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 border border-blue-100 flex items-center justify-center font-mono text-xs font-semibold shrink-0">
                                     WIN
                                 </div>
-                                <div class="min-w-0">
-                                    <span class="block text-[11px] text-blue-600 font-medium truncate">JueViole-aldi / windows-server-homelab</span>
-                                    <h4 class="text-base font-bold text-slate-900 leading-snug">Windows Server 2019 &amp; Endpoint Windows 10 Lab</h4>
-                                </div>
+                                <span class="text-xs font-mono text-stone-400 truncate">windows-server-homelab</span>
                             </div>
-                            <span class="self-start text-[11px] bg-emerald-50 text-emerald-700 border border-emerald-200 px-2.5 py-0.5 rounded whitespace-nowrap flex-shrink-0">
-                                Dokumentasi &amp; Screenshot
+                            <span class="text-[11px] font-medium text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full whitespace-nowrap shrink-0">
+                                Docs &amp; Screenshots
                             </span>
                         </div>
 
-                        <p class="text-sm text-slate-600 leading-relaxed">
-                            Praktik laboratorium mandiri dalam membangun, mengelola, dan melakukan <em>troubleshooting</em> jaringan <strong>Server–Client (Internal Network)</strong> menggunakan <strong>Windows Server 2019</strong> dan <strong>Windows 10 Pro (Domain-Joined)</strong> di Oracle VM VirtualBox:
+                        <h4 class="text-lg font-bold text-stone-900 leading-snug">
+                            Windows Server 2019 &amp; Windows 10 Endpoint Lab
+                        </h4>
+
+                        <p class="text-sm text-stone-600 leading-relaxed mt-2">
+                            Praktik <em>home lab</em> mandiri dalam membangun, mengelola, dan melakukan <em>troubleshooting</em> arsitektur <strong class="font-semibold text-stone-800">Server–Client (Internal Network)</strong> dengan <strong class="font-semibold text-stone-800">Windows Server 2019</strong> dan <strong class="font-semibold text-stone-800">Windows 10 Pro (Domain-Joined)</strong> di Oracle VM VirtualBox.
                         </p>
 
-                        <!-- 3 Kelompok Modul Detail Windows Server -->
-                        <div class="space-y-2.5 pt-1">
-                            <div class="p-3 rounded-md bg-slate-50 border border-slate-200/80">
-                                <p class="text-xs font-bold text-slate-800">01. Active Directory (<code class="font-mono text-[11px] bg-slate-200/60 text-slate-700 px-1 py-0.5 rounded">dsa.msc</code>), OU &amp; DHCP (<code class="font-mono text-[11px] bg-slate-200/60 text-slate-700 px-1 py-0.5 rounded">dhcpmgmt.msc</code>)</p>
-                                <p class="text-xs text-slate-600 mt-0.5 leading-relaxed">Pengelolaan akun pengguna dan <em>Organizational Unit (OU)</em> per divisi, konfigurasi <em>DHCP Scope</em> (<code class="font-mono text-[11px] bg-slate-200/60 text-slate-700 px-1 py-0.5 rounded">.10</code>–<code class="font-mono text-[11px] bg-slate-200/60 text-slate-700 px-1 py-0.5 rounded">.100</code>), penanganan <em>Rogue DHCP / IP Conflict</em> (<code class="font-mono text-[11px] bg-slate-200/60 text-slate-700 px-1 py-0.5 rounded">ipconfig /release &amp; /renew</code>), serta uji konektivitas ICMP Ping dua arah (<code class="font-mono text-[11px] bg-slate-200/60 text-slate-700 px-1 py-0.5 rounded">0% packet loss</code>).</p>
+                        <!-- 3 Modul Detail (Clean Divider List, Tanpa Kotak Kaku) -->
+                        <div class="mt-5 divide-y divide-stone-100 border-t border-stone-100">
+                            <div class="py-3.5 flex gap-3.5">
+                                <span class="font-mono text-xs text-stone-400 pt-0.5 shrink-0">01</span>
+                                <div class="min-w-0">
+                                    <p class="text-[13px] font-semibold text-stone-800">Active Directory, OU &amp; DHCP Server</p>
+                                    <p class="text-[13px] text-stone-500 mt-1 leading-relaxed">
+                                        Manajemen <em>user account</em> &amp; <em>Organizational Unit</em> via <span class="cmd">dsa.msc</span>, konfigurasi <em>DHCP Scope</em> (.10–.100) di <span class="cmd">dhcpmgmt.msc</span>, resolusi <em>Rogue DHCP / IP Conflict</em> (<span class="cmd">ipconfig /renew</span>), serta verifikasi ICMP Ping dua arah (0% <em>packet loss</em>).
+                                    </p>
+                                </div>
                             </div>
-                            <div class="p-3 rounded-md bg-slate-50 border border-slate-200/80">
-                                <p class="text-xs font-bold text-slate-800">02. SMB File Server &amp; Deployment MS Office LTSC 2021 (<code class="font-mono text-[11px] bg-slate-200/60 text-slate-700 px-1 py-0.5 rounded">.bat</code>)</p>
-                                <p class="text-xs text-slate-600 mt-0.5 leading-relaxed">Penyediaan <em>Shared Folder</em> terpusat, pemetaan <em>Network Drive</em> (<code class="font-mono text-[11px] bg-slate-200/60 text-slate-700 px-1 py-0.5 rounded">net use Z:</code>), serta otomatisasi instalasi <strong>Microsoft Office LTSC 2021</strong> menggunakan <em>Office Deployment Tool</em> (<code class="font-mono text-[11px] bg-slate-200/60 text-slate-700 px-1 py-0.5 rounded">setup.exe</code> &amp; <code class="font-mono text-[11px] bg-slate-200/60 text-slate-700 px-1 py-0.5 rounded">Configuration.xml</code>) melalui <em>Batch Script</em>.</p>
+
+                            <div class="py-3.5 flex gap-3.5">
+                                <span class="font-mono text-xs text-stone-400 pt-0.5 shrink-0">02</span>
+                                <div class="min-w-0">
+                                    <p class="text-[13px] font-semibold text-stone-800">SMB File Server &amp; MS Office LTSC 2021 Deployment</p>
+                                    <p class="text-[13px] text-stone-500 mt-1 leading-relaxed">
+                                        Konfigurasi <em>Shared Folder</em> terpusat, <em>Network Drive mapping</em> (<span class="cmd">net use Z:</span>), serta otomatisasi <em>deployment</em> Microsoft Office LTSC 2021 memakai <em>Office Deployment Tool</em> (<span class="cmd">Configuration.xml</span>) dan <em>Batch Script</em> (<span class="cmd">.bat</span>).
+                                    </p>
+                                </div>
                             </div>
-                            <div class="p-3 rounded-md bg-slate-50 border border-slate-200/80">
-                                <p class="text-xs font-bold text-slate-800">03. Group Policy (<code class="font-mono text-[11px] bg-slate-200/60 text-slate-700 px-1 py-0.5 rounded">gpmc.msc</code>), Event Viewer &amp; Firewall (<code class="font-mono text-[11px] bg-slate-200/60 text-slate-700 px-1 py-0.5 rounded">wf.msc</code>)</p>
-                                <p class="text-xs text-slate-600 mt-0.5 leading-relaxed">Penerapan pembatasan akses <em>Control Panel</em> di sisi Client via GPO (<code class="font-mono text-[11px] bg-slate-200/60 text-slate-700 px-1 py-0.5 rounded">gpupdate /force</code> &amp; <code class="font-mono text-[11px] bg-slate-200/60 text-slate-700 px-1 py-0.5 rounded">gpresult /r</code>), pelacakan <em>error log</em> sistem di <em>Windows Event Viewer</em>, dan pengaturan aturan <em>port</em> pada <em>Windows Firewall</em>.</p>
+
+                            <div class="py-3.5 flex gap-3.5">
+                                <span class="font-mono text-xs text-stone-400 pt-0.5 shrink-0">03</span>
+                                <div class="min-w-0">
+                                    <p class="text-[13px] font-semibold text-stone-800">Group Policy (GPO), Event Viewer &amp; Windows Firewall</p>
+                                    <p class="text-[13px] text-stone-500 mt-1 leading-relaxed">
+                                        Pembatasan akses <em>Control Panel</em> di sisi <em>client</em> via <span class="cmd">gpmc.msc</span> (<span class="cmd">gpupdate /force</span> &amp; <span class="cmd">gpresult /r</span>), analisis <em>error log</em> di <em>Windows Event Viewer</em>, dan pengaturan <em>port rules</em> di <span class="cmd">wf.msc</span>.
+                                    </p>
+                                </div>
                             </div>
                         </div>
                     </div>
 
-                    <div class="pt-4 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                        <span class="text-xs text-slate-500">AD DS • DHCP • SMB ODT • GPO • Firewall</span>
-                        <a href="https://github.com/JueViole-aldi/windows-server-homelab" target="_blank" class="inline-flex items-center justify-center gap-1.5 text-xs font-semibold bg-slate-900 text-white px-4 py-2.5 rounded-md hover:bg-slate-800 transition w-full sm:w-auto">
-                            Lihat Dokumentasi &amp; Screenshot ↗
+                    <!-- Footer Card -->
+                    <div class="pt-5 mt-2 border-t border-stone-100 flex flex-wrap items-center justify-between gap-3">
+                        <div class="flex flex-wrap gap-1.5">
+                            <span class="text-[11px] font-medium text-stone-500 bg-stone-100/80 px-2.5 py-1 rounded-full">AD DS</span>
+                            <span class="text-[11px] font-medium text-stone-500 bg-stone-100/80 px-2.5 py-1 rounded-full">DHCP</span>
+                            <span class="text-[11px] font-medium text-stone-500 bg-stone-100/80 px-2.5 py-1 rounded-full">SMB ODT</span>
+                            <span class="text-[11px] font-medium text-stone-500 bg-stone-100/80 px-2.5 py-1 rounded-full">GPO</span>
+                        </div>
+                        <a href="https://github.com/JueViole-aldi/windows-server-homelab" target="_blank" class="inline-flex items-center justify-center gap-1.5 text-xs font-medium bg-stone-900 text-white px-4 py-2 rounded-xl hover:bg-stone-800 transition whitespace-nowrap shrink-0">
+                            Lihat di GitHub ↗
                         </a>
                     </div>
                 </article>
 
                 <!-- Repo 2: Linux Ubuntu 26.04.1 LTS Administration -->
-                <article class="min-w-0 bg-white rounded-lg border border-slate-200 p-5 sm:p-6 flex flex-col justify-between space-y-5">
-                    <div class="space-y-4">
-                        <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-2.5">
+                <article class="min-w-0 bg-white rounded-2xl border border-stone-200/75 shadow-[0_2px_12px_-4px_rgba(0,0,0,0.04)] hover:shadow-[0_12px_28px_-10px_rgba(0,0,0,0.08)] hover:border-stone-300/80 transition-all duration-300 p-6 sm:p-7 flex flex-col justify-between">
+                    <div>
+                        <!-- Header Card -->
+                        <div class="flex items-center justify-between gap-3 mb-4">
                             <div class="flex items-center gap-3 min-w-0">
-                                <div class="w-10 h-10 rounded-lg bg-slate-900 text-amber-400 flex items-center justify-center font-mono text-sm font-bold flex-shrink-0">
+                                <div class="w-10 h-10 rounded-xl bg-amber-50 text-amber-700 border border-amber-100 flex items-center justify-center font-mono text-xs font-semibold shrink-0">
                                     &gt;_
                                 </div>
-                                <div class="min-w-0">
-                                    <span class="block text-[11px] text-blue-600 font-medium truncate">JueViole-aldi / linux-server-administration</span>
-                                    <h4 class="text-base font-bold text-slate-900 leading-snug">Linux (Ubuntu 26.04.1 LTS) Administration Lab</h4>
-                                </div>
+                                <span class="text-xs font-mono text-stone-400 truncate">linux-server-administration</span>
                             </div>
-                            <span class="self-start text-[11px] bg-emerald-50 text-emerald-700 border border-emerald-200 px-2.5 py-0.5 rounded whitespace-nowrap flex-shrink-0">
-                                Dokumentasi &amp; Screenshot
+                            <span class="text-[11px] font-medium text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full whitespace-nowrap shrink-0">
+                                Docs &amp; Screenshots
                             </span>
                         </div>
 
-                        <p class="text-sm text-slate-600 leading-relaxed">
-                            Praktik laboratorium mandiri dalam pengoperasian, pemantauan sumber daya, dan pengamanan sistem operasi <strong>Linux Ubuntu 26.04.1 LTS</strong> berbasis baris perintah (<em>Command Line Interface</em> / CLI):
+                        <h4 class="text-lg font-bold text-stone-900 leading-snug">
+                            Linux (Ubuntu 26.04.1 LTS) Administration Lab
+                        </h4>
+
+                        <p class="text-sm text-stone-600 leading-relaxed mt-2">
+                            Praktik <em>home lab</em> mandiri dalam administrasi, <em>resource monitoring</em>, dan pengamanan OS <strong class="font-semibold text-stone-800">Linux Ubuntu 26.04.1 LTS</strong> berbasis CLI (<em>Command Line Interface</em>).
                         </p>
 
-                        <!-- 3 Kelompok Modul Detail Linux Server -->
-                        <div class="space-y-2.5 pt-1">
-                            <div class="p-3 rounded-md bg-slate-50 border border-slate-200/80">
-                                <p class="text-xs font-bold text-slate-800">01. Manajemen User, Grup Divisi &amp; Hak Akses (<code class="font-mono text-[11px] bg-slate-200/60 text-slate-700 px-1 py-0.5 rounded">chmod 750</code>)</p>
-                                <p class="text-xs text-slate-600 mt-0.5 leading-relaxed">Pembuatan akun staf (<code class="font-mono text-[11px] bg-slate-200/60 text-slate-700 px-1 py-0.5 rounded">adduser</code>), pengelompokan grup divisi (<code class="font-mono text-[11px] bg-slate-200/60 text-slate-700 px-1 py-0.5 rounded">groupadd</code>, <code class="font-mono text-[11px] bg-slate-200/60 text-slate-700 px-1 py-0.5 rounded">usermod</code>, <code class="font-mono text-[11px] bg-slate-200/60 text-slate-700 px-1 py-0.5 rounded">gpasswd</code>), perubahan kepemilikan direktori (<code class="font-mono text-[11px] bg-slate-200/60 text-slate-700 px-1 py-0.5 rounded">chown</code>), serta pembatasan izin akses folder kerja bersama (<code class="font-mono text-[11px] bg-slate-200/60 text-slate-700 px-1 py-0.5 rounded">chmod 750</code>).</p>
+                        <!-- 3 Modul Detail (Clean Divider List, Tanpa Kotak Kaku) -->
+                        <div class="mt-5 divide-y divide-stone-100 border-t border-stone-100">
+                            <div class="py-3.5 flex gap-3.5">
+                                <span class="font-mono text-xs text-stone-400 pt-0.5 shrink-0">01</span>
+                                <div class="min-w-0">
+                                    <p class="text-[13px] font-semibold text-stone-800">User, Group &amp; Access Permission Management</p>
+                                    <p class="text-[13px] text-stone-500 mt-1 leading-relaxed">
+                                        Pembuatan akun staf (<span class="cmd">adduser</span>), pengelolaan grup divisi (<span class="cmd">groupadd</span>, <span class="cmd">usermod</span>, <span class="cmd">gpasswd</span>), pengaturan <em>directory ownership</em> (<span class="cmd">chown</span>), serta pembatasan <em>permission</em> folder kerja bersama (<span class="cmd">chmod 750</span>).
+                                    </p>
+                                </div>
                             </div>
-                            <div class="p-3 rounded-md bg-slate-50 border border-slate-200/80">
-                                <p class="text-xs font-bold text-slate-800">02. Manajemen Paket, Storage Audit &amp; System Logs</p>
-                                <p class="text-xs text-slate-600 mt-0.5 leading-relaxed">Pengelolaan paket aplikasi (<code class="font-mono text-[11px] bg-slate-200/60 text-slate-700 px-1 py-0.5 rounded">apt</code> &amp; <code class="font-mono text-[11px] bg-slate-200/60 text-slate-700 px-1 py-0.5 rounded">dpkg -s</code>), pemeriksaan kapasitas partisi dan direktori (<code class="font-mono text-[11px] bg-slate-200/60 text-slate-700 px-1 py-0.5 rounded">df -h</code>, <code class="font-mono text-[11px] bg-slate-200/60 text-slate-700 px-1 py-0.5 rounded">lsblk</code>, <code class="font-mono text-[11px] bg-slate-200/60 text-slate-700 px-1 py-0.5 rounded">du -sh</code>), pemantauan CPU/RAM &amp; PID (<code class="font-mono text-[11px] bg-slate-200/60 text-slate-700 px-1 py-0.5 rounded">htop</code>), serta investigasi log pada <code class="font-mono text-[11px] bg-slate-200/60 text-slate-700 px-1 py-0.5 rounded">/var/log/syslog</code> dengan <code class="font-mono text-[11px] bg-slate-200/60 text-slate-700 px-1 py-0.5 rounded">tail</code> dan <code class="font-mono text-[11px] bg-slate-200/60 text-slate-700 px-1 py-0.5 rounded">grep</code>.</p>
+
+                            <div class="py-3.5 flex gap-3.5">
+                                <span class="font-mono text-xs text-stone-400 pt-0.5 shrink-0">02</span>
+                                <div class="min-w-0">
+                                    <p class="text-[13px] font-semibold text-stone-800">Package Management, Storage Audit &amp; System Logs</p>
+                                    <p class="text-[13px] text-stone-500 mt-1 leading-relaxed">
+                                        Manajemen <em>package</em> (<span class="cmd">apt</span> &amp; <span class="cmd">dpkg -s</span>), audit kapasitas <em>storage</em> (<span class="cmd">df -h</span>, <span class="cmd">lsblk</span>, <span class="cmd">du -sh</span>), <em>monitoring</em> CPU/RAM &amp; PID (<span class="cmd">htop</span>), serta analisis <span class="cmd">/var/log/syslog</span> memakai <span class="cmd">tail</span> dan <span class="cmd">grep</span>.
+                                    </p>
+                                </div>
                             </div>
-                            <div class="p-3 rounded-md bg-slate-50 border border-slate-200/80">
-                                <p class="text-xs font-bold text-slate-800">03. Firewall (UFW), Remote SSH Lintas OS &amp; Backup (<code class="font-mono text-[11px] bg-slate-200/60 text-slate-700 px-1 py-0.5 rounded">tar</code> / Cron)</p>
-                                <p class="text-xs text-slate-600 mt-0.5 leading-relaxed">Pengamanan port layanan dengan <em>Uncomplicated Firewall</em> (<code class="font-mono text-[11px] bg-slate-200/60 text-slate-700 px-1 py-0.5 rounded">ufw allow ssh</code> &amp; <code class="font-mono text-[11px] bg-slate-200/60 text-slate-700 px-1 py-0.5 rounded">80/tcp</code>), pengujian kendali jarak jauh via OpenSSH dari CMD Windows 10, serta kompresi <em>backup</em> direktori (<code class="font-mono text-[11px] bg-slate-200/60 text-slate-700 px-1 py-0.5 rounded">tar -czvf</code>) dan jadwal otomatis (<code class="font-mono text-[11px] bg-slate-200/60 text-slate-700 px-1 py-0.5 rounded">crontab -e</code>).</p>
+
+                            <div class="py-3.5 flex gap-3.5">
+                                <span class="font-mono text-xs text-stone-400 pt-0.5 shrink-0">03</span>
+                                <div class="min-w-0">
+                                    <p class="text-[13px] font-semibold text-stone-800">UFW Firewall, Cross-OS Remote SSH &amp; Automated Backup</p>
+                                    <p class="text-[13px] text-stone-500 mt-1 leading-relaxed">
+                                        Pengamanan <em>service port</em> dengan UFW (<span class="cmd">ufw allow ssh</span> &amp; <span class="cmd">80/tcp</span>), uji <em>remote access</em> via OpenSSH dari CMD Windows 10, serta kompresi <em>backup</em> (<span class="cmd">tar -czvf</span>) dan penjadwalan otomatis (<span class="cmd">crontab -e</span>).
+                                    </p>
+                                </div>
                             </div>
                         </div>
                     </div>
 
-                    <div class="pt-4 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                        <span class="text-xs text-slate-500">Ubuntu 26.04 LTS • Chmod • Syslog • UFW • SSH • Backup</span>
-                        <a href="https://github.com/JueViole-aldi/linux-server-administration" target="_blank" class="inline-flex items-center justify-center gap-1.5 text-xs font-semibold bg-slate-900 text-white px-4 py-2.5 rounded-md hover:bg-slate-800 transition w-full sm:w-auto">
-                            Lihat Dokumentasi &amp; Screenshot ↗
+                    <!-- Footer Card -->
+                    <div class="pt-5 mt-2 border-t border-stone-100 flex flex-wrap items-center justify-between gap-3">
+                        <div class="flex flex-wrap gap-1.5">
+                            <span class="text-[11px] font-medium text-stone-500 bg-stone-100/80 px-2.5 py-1 rounded-full">Ubuntu LTS</span>
+                            <span class="text-[11px] font-medium text-stone-500 bg-stone-100/80 px-2.5 py-1 rounded-full">Syslog</span>
+                            <span class="text-[11px] font-medium text-stone-500 bg-stone-100/80 px-2.5 py-1 rounded-full">UFW</span>
+                            <span class="text-[11px] font-medium text-stone-500 bg-stone-100/80 px-2.5 py-1 rounded-full">SSH</span>
+                        </div>
+                        <a href="https://github.com/JueViole-aldi/linux-server-administration" target="_blank" class="inline-flex items-center justify-center gap-1.5 text-xs font-medium bg-stone-900 text-white px-4 py-2 rounded-xl hover:bg-stone-800 transition whitespace-nowrap shrink-0">
+                            Lihat di GitHub ↗
                         </a>
                     </div>
                 </article>
@@ -347,87 +426,87 @@
         </section>
 
         <!-- Sertifikasi & Pelatihan -->
-        <section id="sertifikasi" class="py-16 border-b border-slate-200">
+        <section id="sertifikasi" class="py-16 md:py-20 border-b border-stone-200/70">
             <div class="mb-10">
-                <p class="text-xs uppercase tracking-wider text-blue-600 font-semibold">Kredensial &amp; Lisensi</p>
-                <h2 class="text-2xl font-bold text-slate-900 mt-1">Sertifikasi Kompetensi</h2>
+                <p class="text-xs font-semibold text-blue-600 tracking-wide uppercase">Credentials &amp; Licenses</p>
+                <h2 class="text-2xl font-bold text-stone-900 mt-1 tracking-tight">Sertifikasi Kompetensi</h2>
             </div>
 
             <div class="space-y-6">
 
                 <!-- Kartu 1: Google IT Support Professional Certificate -->
-                <article class="bg-white rounded-xl border border-slate-200 overflow-hidden grid grid-cols-1 md:grid-cols-12">
+                <article class="bg-white rounded-2xl border border-stone-200/75 shadow-[0_2px_12px_-4px_rgba(0,0,0,0.04)] overflow-hidden grid grid-cols-1 md:grid-cols-12">
                     <!-- Kolom Kiri: Preview & Slider Sertifikat -->
-                    <div class="md:col-span-5 min-w-0 bg-slate-100/80 border-b md:border-b-0 md:border-r border-slate-200 flex flex-col">
+                    <div class="md:col-span-5 min-w-0 bg-stone-100/70 border-b md:border-b-0 md:border-r border-stone-100 flex flex-col">
                         <div class="relative w-full h-60 sm:h-64 md:h-auto md:flex-1 md:min-h-[260px] overflow-hidden group">
-                            <div class="absolute inset-0 p-4 flex items-center justify-center">
+                            <div class="absolute inset-0 p-5 flex items-center justify-center">
                                 <img id="coursera-card-img" src="sertif-coursera-pro.jpg" alt="Google IT Support Professional Certificate — Aldi Ramadhan"
                                      onclick="openSliderLightbox('coursera')"
-                                     class="max-w-full max-h-full w-auto h-auto object-contain rounded shadow-sm border border-slate-200/80 bg-white cursor-pointer group-hover:scale-[1.02] transition duration-300"
+                                     class="max-w-full max-h-full w-auto h-auto object-contain rounded-lg shadow-sm border border-stone-200/70 bg-white cursor-pointer group-hover:scale-[1.02] transition duration-300"
                                      onerror="handleCertImgError(this, 'Google+IT+Support+Professional+Certificate')">
                             </div>
 
-                            <span id="coursera-card-badge" class="absolute top-3 right-3 z-10 bg-slate-900/80 backdrop-blur-sm text-white text-[11px] font-medium px-2.5 py-0.5 rounded-full pointer-events-none">
+                            <span id="coursera-card-badge" class="absolute top-3.5 right-3.5 z-10 bg-stone-900/75 backdrop-blur-sm text-white text-[11px] font-medium px-2.5 py-0.5 rounded-full pointer-events-none">
                                 1 / 6
                             </span>
 
-                            <button type="button" onclick="changeCertSlide('coursera', -1, event)" class="absolute left-2.5 top-1/2 -translate-y-1/2 z-10 w-8 h-8 rounded-full bg-slate-900/75 text-white hover:bg-slate-900 flex items-center justify-center text-xs transition shadow" title="Sertifikat Sebelumnya">
+                            <button type="button" onclick="changeCertSlide('coursera', -1, event)" class="absolute left-3 top-1/2 -translate-y-1/2 z-10 w-8 h-8 rounded-full bg-white/90 text-stone-700 hover:bg-stone-900 hover:text-white flex items-center justify-center text-xs transition shadow-sm border border-stone-200/80" title="Sertifikat Sebelumnya">
                                 &#10094;
                             </button>
 
-                            <button type="button" onclick="changeCertSlide('coursera', 1, event)" class="absolute right-2.5 top-1/2 -translate-y-1/2 z-10 w-8 h-8 rounded-full bg-slate-900/75 text-white hover:bg-slate-900 flex items-center justify-center text-xs transition shadow" title="Sertifikat Berikutnya">
+                            <button type="button" onclick="changeCertSlide('coursera', 1, event)" class="absolute right-3 top-1/2 -translate-y-1/2 z-10 w-8 h-8 rounded-full bg-white/90 text-stone-700 hover:bg-stone-900 hover:text-white flex items-center justify-center text-xs transition shadow-sm border border-stone-200/80" title="Sertifikat Berikutnya">
                                 &#10095;
                             </button>
                         </div>
-                        <div class="px-4 py-2.5 bg-white border-t border-slate-200 flex items-center justify-between gap-2 min-w-0 flex-shrink-0">
-                            <span id="coursera-card-title" class="text-xs font-medium text-slate-700 truncate min-w-0 flex-1">
+                        <div class="px-5 py-3 bg-white border-t border-stone-100 flex items-center justify-between gap-2 min-w-0 shrink-0">
+                            <span id="coursera-card-title" class="text-xs font-medium text-stone-700 truncate min-w-0 flex-1">
                                 ★ Utama — Google IT Support Professional Certificate
                             </span>
-                            <span class="text-[11px] text-slate-400 whitespace-nowrap flex-shrink-0">Klik untuk zoom</span>
+                            <span class="text-[11px] text-stone-400 whitespace-nowrap shrink-0">Klik untuk zoom</span>
                         </div>
                     </div>
 
                     <!-- Kolom Kanan: Detail Program & Fokus Modul -->
-                    <div class="md:col-span-7 min-w-0 p-5 sm:p-6 flex flex-col justify-between space-y-4">
-                        <div class="space-y-3.5">
+                    <div class="md:col-span-7 min-w-0 p-6 sm:p-7 flex flex-col justify-between space-y-5">
+                        <div class="space-y-4">
                             <div class="flex flex-wrap items-center justify-between gap-2">
                                 <span class="text-xs font-semibold text-blue-600">Google • Coursera</span>
-                                <span class="text-[11px] font-medium px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200">
+                                <span class="text-[11px] font-medium px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700">
                                     Professional Certificate • Nov 2026
                                 </span>
                             </div>
 
                             <div>
-                                <h3 class="text-lg font-bold text-slate-900 leading-snug">Google IT Support Professional Certificate</h3>
-                                <p class="text-sm text-slate-600 mt-1 leading-relaxed">
-                                    Menyelesaikan seluruh rangkaian program <strong>Google IT Support Professional Certificate</strong> (5 modul inti IT Support), mencakup dukungan teknis, jaringan komputer, sistem operasi, administrasi infrastruktur server, hingga keamanan sistem.
+                                <h3 class="text-lg font-bold text-stone-900 leading-snug">Google IT Support Professional Certificate</h3>
+                                <p class="text-sm text-stone-600 mt-1.5 leading-relaxed">
+                                    Menyelesaikan seluruh rangkaian program <strong class="font-semibold text-stone-800">Google IT Support Professional Certificate</strong> (5 modul inti), mencakup <em>technical support</em>, <em>computer networking</em>, <em>operating systems</em>, <em>server infrastructure administration</em>, hingga <em>IT security</em>.
                                 </p>
                             </div>
 
-                            <div class="space-y-2 pt-1 text-xs text-slate-600 leading-relaxed">
-                                <div class="pl-3 border-l-2 border-blue-600">
-                                    <span class="font-semibold text-slate-900">System Administration &amp; IT Infrastructure Services (Modul 4):</span>
-                                    Manajemen <em>Directory Services</em> (Active Directory, GPO), DNS/DHCP, <em>file sharing</em>, layanan cloud/server, serta strategi <em>backup &amp; recovery</em>.
+                            <div class="space-y-2.5 pt-1 text-[13px] text-stone-600 leading-relaxed">
+                                <div class="pl-3.5 border-l-2 border-blue-500/80">
+                                    <span class="font-semibold text-stone-800">System Administration &amp; IT Infrastructure Services (Modul 4):</span>
+                                    Manajemen <em>Directory Services</em> (Active Directory, GPO), DNS/DHCP, <em>file sharing</em>, <em>cloud/server services</em>, serta <em>backup &amp; recovery</em>.
                                 </div>
-                                <div class="pl-3 border-l-2 border-blue-600">
-                                    <span class="font-semibold text-slate-900">IT Security: Defense Against the Digital Dark Arts (Modul 5):</span>
-                                    Prinsip keamanan jaringan, autentikasi &amp; enkripsi, aturan <em>firewall</em>, <em>system hardening</em>, serta pertahanan dari ancaman siber.
+                                <div class="pl-3.5 border-l-2 border-blue-500/80">
+                                    <span class="font-semibold text-stone-800">IT Security: Defense Against the Digital Dark Arts (Modul 5):</span>
+                                    Prinsip <em>network security</em>, <em>authentication &amp; encryption</em>, <em>firewall rules</em>, <em>system hardening</em>, serta mitigasi ancaman siber.
                                 </div>
-                                <div class="pl-3 border-l-2 border-slate-300">
-                                    <span class="font-semibold text-slate-900">OS Power User, Networking &amp; Technical Support (Modul 1–3):</span>
+                                <div class="pl-3.5 border-l-2 border-stone-200">
+                                    <span class="font-semibold text-stone-800">OS Power User, Networking &amp; Technical Support (Modul 1–3):</span>
                                     Administrasi Linux CLI &amp; Windows, manajemen <em>user &amp; permission</em>, <em>system logs</em>, model TCP/IP, dan <em>troubleshooting</em> perangkat serta jaringan.
                                 </div>
                             </div>
                         </div>
 
-                        <div class="pt-3.5 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
-                            <span class="text-xs text-slate-500">Active Directory • Linux CLI • DNS/DHCP • IT Security</span>
+                        <div class="pt-4 border-t border-stone-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                            <span class="text-xs text-stone-400">Active Directory • Linux CLI • DNS/DHCP • IT Security</span>
                             <div class="flex items-center gap-4 whitespace-nowrap">
                                 <a href="https://coursera.org/verify/professional-cert/MEWB2N7TLM4G" target="_blank" class="text-xs font-semibold text-blue-600 hover:underline">
-                                    Verifikasi Sertifikat ↗
+                                    Verify Credential ↗
                                 </a>
-                                <a href="#proyek" class="text-xs font-semibold text-slate-600 hover:text-slate-900 hover:underline">
-                                    Praktik Lab ↗
+                                <a href="#proyek" class="text-xs font-medium text-stone-500 hover:text-stone-900 hover:underline">
+                                    Home Lab ↗
                                 </a>
                             </div>
                         </div>
@@ -435,68 +514,68 @@
                 </article>
 
                 <!-- Kartu 2: Sertifikat Kompetensi BNSP -->
-                <article class="bg-white rounded-xl border border-slate-200 overflow-hidden grid grid-cols-1 md:grid-cols-12">
+                <article class="bg-white rounded-2xl border border-stone-200/75 shadow-[0_2px_12px_-4px_rgba(0,0,0,0.04)] overflow-hidden grid grid-cols-1 md:grid-cols-12">
                     <!-- Kolom Kiri: Preview & Slider Depan/Belakang BNSP -->
-                    <div class="md:col-span-5 min-w-0 bg-slate-100/80 border-b md:border-b-0 md:border-r border-slate-200 flex flex-col">
+                    <div class="md:col-span-5 min-w-0 bg-stone-100/70 border-b md:border-b-0 md:border-r border-stone-100 flex flex-col">
                         <div class="relative w-full h-64 sm:h-72 md:h-auto md:flex-1 md:min-h-[260px] overflow-hidden group">
-                            <div class="absolute inset-0 p-4 flex items-center justify-center">
+                            <div class="absolute inset-0 p-5 flex items-center justify-center">
                                 <img id="bnsp-card-img" src="sertif-bnsp.jpg" alt="Sertifikat Kompetensi BNSP"
                                      onclick="openSliderLightbox('bnsp')"
-                                     class="max-w-full max-h-full w-auto h-auto object-contain rounded shadow-sm border border-slate-200/80 bg-white cursor-pointer group-hover:scale-[1.02] transition duration-300"
+                                     class="max-w-full max-h-full w-auto h-auto object-contain rounded-lg shadow-sm border border-stone-200/70 bg-white cursor-pointer group-hover:scale-[1.02] transition duration-300"
                                      onerror="handleCertImgError(this, 'Sertifikat+BNSP')">
                             </div>
 
-                            <span id="bnsp-card-badge" class="absolute top-3 right-3 z-10 bg-slate-900/80 backdrop-blur-sm text-white text-[11px] font-medium px-2.5 py-0.5 rounded-full pointer-events-none">
+                            <span id="bnsp-card-badge" class="absolute top-3.5 right-3.5 z-10 bg-stone-900/75 backdrop-blur-sm text-white text-[11px] font-medium px-2.5 py-0.5 rounded-full pointer-events-none">
                                 1 / 2
                             </span>
 
-                            <button type="button" onclick="changeCertSlide('bnsp', -1, event)" class="absolute left-2.5 top-1/2 -translate-y-1/2 z-10 w-8 h-8 rounded-full bg-slate-900/75 text-white hover:bg-slate-900 flex items-center justify-center text-xs transition shadow" title="Halaman Sebelumnya">
+                            <button type="button" onclick="changeCertSlide('bnsp', -1, event)" class="absolute left-3 top-1/2 -translate-y-1/2 z-10 w-8 h-8 rounded-full bg-white/90 text-stone-700 hover:bg-stone-900 hover:text-white flex items-center justify-center text-xs transition shadow-sm border border-stone-200/80" title="Halaman Sebelumnya">
                                 &#10094;
                             </button>
 
-                            <button type="button" onclick="changeCertSlide('bnsp', 1, event)" class="absolute right-2.5 top-1/2 -translate-y-1/2 z-10 w-8 h-8 rounded-full bg-slate-900/75 text-white hover:bg-slate-900 flex items-center justify-center text-xs transition shadow" title="Halaman Berikutnya">
+                            <button type="button" onclick="changeCertSlide('bnsp', 1, event)" class="absolute right-3 top-1/2 -translate-y-1/2 z-10 w-8 h-8 rounded-full bg-white/90 text-stone-700 hover:bg-stone-900 hover:text-white flex items-center justify-center text-xs transition shadow-sm border border-stone-200/80" title="Halaman Berikutnya">
                                 &#10095;
                             </button>
                         </div>
-                        <div class="px-4 py-2.5 bg-white border-t border-slate-200 flex items-center justify-between gap-2 min-w-0 flex-shrink-0">
-                            <span id="bnsp-card-title" class="text-xs font-medium text-slate-700 truncate min-w-0 flex-1">
+                        <div class="px-5 py-3 bg-white border-t border-stone-100 flex items-center justify-between gap-2 min-w-0 shrink-0">
+                            <span id="bnsp-card-title" class="text-xs font-medium text-stone-700 truncate min-w-0 flex-1">
                                 1. Halaman Depan — Sertifikat Kompetensi
                             </span>
-                            <span class="text-[11px] text-slate-400 whitespace-nowrap flex-shrink-0">Klik untuk zoom</span>
+                            <span class="text-[11px] text-stone-400 whitespace-nowrap shrink-0">Klik untuk zoom</span>
                         </div>
                     </div>
 
                     <!-- Kolom Kanan: Detail BNSP -->
-                    <div class="md:col-span-7 min-w-0 p-5 sm:p-6 flex flex-col justify-between space-y-4">
-                        <div class="space-y-3.5">
+                    <div class="md:col-span-7 min-w-0 p-6 sm:p-7 flex flex-col justify-between space-y-5">
+                        <div class="space-y-4">
                             <div class="flex flex-wrap items-center justify-between gap-2">
                                 <span class="text-xs font-semibold text-blue-600">BNSP • LSP SMK Al Hidayah 1 Jakarta</span>
-                                <span class="text-[11px] font-medium px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600 border border-slate-200">
+                                <span class="text-[11px] font-medium px-2.5 py-1 rounded-full bg-stone-100 text-stone-600">
                                     KKNI Level II • Okt 2022
                                 </span>
                             </div>
 
                             <div>
-                                <h3 class="text-lg font-bold text-slate-900 leading-snug">Sertifikat Kompetensi — Teknik Komputer dan Jaringan</h3>
-                                <p class="text-sm text-slate-600 mt-1 leading-relaxed">
+                                <h3 class="text-lg font-bold text-stone-900 leading-snug">Sertifikat Kompetensi — Teknik Komputer dan Jaringan</h3>
+                                <p class="text-sm text-stone-600 mt-1.5 leading-relaxed">
                                     Sertifikasi kompetensi nasional dari Badan Nasional Sertifikasi Profesi (BNSP) pada bidang Teknik Komputer dan Jaringan (<em>Computer and Network Engineering</em>).
                                 </p>
                             </div>
 
-                            <div class="space-y-2 pt-1 text-xs text-slate-600 leading-relaxed">
-                                <div class="pl-3 border-l-2 border-blue-600">
-                                    <span class="font-semibold text-slate-900">Kualifikasi KKNI Level II (TKJ):</span>
-                                    Teruji secara praktik dalam instalasi perangkat jaringan lokal (LAN/WLAN), konfigurasi <em>routing</em> dasar, dan administrasi infrastruktur jaringan.
+                            <div class="space-y-2.5 pt-1 text-[13px] text-stone-600 leading-relaxed">
+                                <div class="pl-3.5 border-l-2 border-blue-500/80">
+                                    <span class="font-semibold text-stone-800">Kualifikasi KKNI Level II (TKJ):</span>
+                                    Teruji secara praktik dalam instalasi perangkat <em>local network</em> (LAN/WLAN), konfigurasi <em>basic routing</em>, dan <em>network infrastructure administration</em>.
                                 </div>
-                                <div class="pl-3 border-l-2 border-slate-300">
-                                    <span class="font-semibold text-slate-900">Detail Registrasi:</span>
-                                    No. Sertifikat <span class="font-medium text-slate-700">61100 2522 2 0000942 2022</span> • No. Reg. <span class="font-medium text-slate-700">J. 1252 00751 2022</span> (Diterbitkan 21 Oktober 2022).
+                                <div class="pl-3.5 border-l-2 border-stone-200">
+                                    <span class="font-semibold text-stone-800">Detail Registrasi:</span>
+                                    No. Sertifikat <span class="font-mono text-xs text-stone-700">61100 2522 2 0000942 2022</span> • No. Reg. <span class="font-mono text-xs text-stone-700">J. 1252 00751 2022</span> (21 Oktober 2022).
                                 </div>
                             </div>
                         </div>
 
-                        <div class="pt-3.5 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
-                            <span class="text-xs text-slate-500">KKNI Level II • LAN/WLAN • Network Admin</span>
+                        <div class="pt-4 border-t border-stone-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                            <span class="text-xs text-stone-400">KKNI Level II • LAN/WLAN • Network Admin</span>
                             <button type="button" onclick="openSliderLightbox('bnsp')" class="text-xs font-semibold text-blue-600 hover:underline whitespace-nowrap text-left sm:text-right">
                                 Lihat Depan &amp; Belakang ↗
                             </button>
@@ -505,58 +584,58 @@
                 </article>
 
                 <!-- Kartu 3: Sertifikat Udemy -->
-                <article class="bg-white rounded-xl border border-slate-200 overflow-hidden grid grid-cols-1 md:grid-cols-12">
+                <article class="bg-white rounded-2xl border border-stone-200/75 shadow-[0_2px_12px_-4px_rgba(0,0,0,0.04)] overflow-hidden grid grid-cols-1 md:grid-cols-12">
                     <!-- Kolom Kiri: Preview Sertifikat Udemy -->
-                    <div class="md:col-span-5 min-w-0 bg-slate-100/80 border-b md:border-b-0 md:border-r border-slate-200 flex flex-col">
+                    <div class="md:col-span-5 min-w-0 bg-stone-100/70 border-b md:border-b-0 md:border-r border-stone-100 flex flex-col">
                         <div class="relative w-full h-60 sm:h-64 md:h-auto md:flex-1 md:min-h-[250px] overflow-hidden group">
-                            <div class="absolute inset-0 p-4 flex items-center justify-center">
+                            <div class="absolute inset-0 p-5 flex items-center justify-center">
                                 <img src="sertif-udemy.jpg" alt="Sertifikat Udemy IT Support Technical Skills Bootcamp"
                                      onclick="openLightbox(this.src, 'IT Support Technical Skills Bootcamp — Udemy (Jobskillshare Community)')"
-                                     class="max-w-full max-h-full w-auto h-auto object-contain rounded shadow-sm border border-slate-200/80 bg-white cursor-pointer group-hover:scale-[1.02] transition duration-300"
+                                     class="max-w-full max-h-full w-auto h-auto object-contain rounded-lg shadow-sm border border-stone-200/70 bg-white cursor-pointer group-hover:scale-[1.02] transition duration-300"
                                      onerror="handleCertImgError(this, 'Sertifikat+Udemy')">
                             </div>
                         </div>
-                        <div class="px-4 py-2.5 bg-white border-t border-slate-200 flex items-center justify-between gap-2 min-w-0 flex-shrink-0">
-                            <span class="text-xs font-medium text-slate-700 truncate min-w-0 flex-1">
-                                Sertifikat Penyelesaian — 42,5 Jam
+                        <div class="px-5 py-3 bg-white border-t border-stone-100 flex items-center justify-between gap-2 min-w-0 shrink-0">
+                            <span class="text-xs font-medium text-stone-700 truncate min-w-0 flex-1">
+                                Certificate of Completion — 42.5 Hours
                             </span>
-                            <span class="text-[11px] text-slate-400 whitespace-nowrap flex-shrink-0">Klik untuk zoom</span>
+                            <span class="text-[11px] text-stone-400 whitespace-nowrap shrink-0">Klik untuk zoom</span>
                         </div>
                     </div>
 
                     <!-- Kolom Kanan: Detail Udemy -->
-                    <div class="md:col-span-7 min-w-0 p-5 sm:p-6 flex flex-col justify-between space-y-4">
-                        <div class="space-y-3.5">
+                    <div class="md:col-span-7 min-w-0 p-6 sm:p-7 flex flex-col justify-between space-y-5">
+                        <div class="space-y-4">
                             <div class="flex flex-wrap items-center justify-between gap-2">
                                 <span class="text-xs font-semibold text-blue-600">Udemy • Jobskillshare Community</span>
-                                <span class="text-[11px] font-medium px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600 border border-slate-200">
-                                    42.5 Jam • Sep 2026
+                                <span class="text-[11px] font-medium px-2.5 py-1 rounded-full bg-stone-100 text-stone-600">
+                                    42.5 Hours • Sep 2026
                                 </span>
                             </div>
 
                             <div>
-                                <h3 class="text-lg font-bold text-slate-900 leading-snug">IT Support Technical Skills Bootcamp</h3>
-                                <p class="text-sm text-slate-600 mt-1 leading-relaxed">
-                                    Pelatihan teknis intensif (42,5 jam) yang berfokus pada operasional harian IT Support, administrasi lingkungan kerja Windows, dan penanganan tiket dukungan pengguna.
+                                <h3 class="text-lg font-bold text-stone-900 leading-snug">IT Support Technical Skills Bootcamp</h3>
+                                <p class="text-sm text-stone-600 mt-1.5 leading-relaxed">
+                                    Pelatihan teknis intensif (42,5 jam) yang berfokus pada operasional harian IT Support, administrasi lingkungan Windows, dan penanganan <em>support ticket</em>.
                                 </p>
                             </div>
 
-                            <div class="space-y-2 pt-1 text-xs text-slate-600 leading-relaxed">
-                                <div class="pl-3 border-l-2 border-blue-600">
-                                    <span class="font-semibold text-slate-900">Active Directory &amp; Windows Server:</span>
-                                    Pengelolaan akun pengguna, <em>reset password</em>, konfigurasi <em>workstation</em> domain, dan pemeliharaan layanan kantor.
+                            <div class="space-y-2.5 pt-1 text-[13px] text-stone-600 leading-relaxed">
+                                <div class="pl-3.5 border-l-2 border-blue-500/80">
+                                    <span class="font-semibold text-stone-800">Active Directory &amp; Windows Server:</span>
+                                    Pengelolaan <em>user account</em>, <em>password reset</em>, konfigurasi <em>domain workstation</em>, dan pemeliharaan layanan kantor.
                                 </div>
-                                <div class="pl-3 border-l-2 border-slate-300">
-                                    <span class="font-semibold text-slate-900">Helpdesk &amp; Troubleshooting Operasional:</span>
-                                    Penanganan kendala <em>hardware</em>, OS, aplikasi pengguna, <em>remote support</em>, serta alur dokumentasi penyelesaian tiket.
+                                <div class="pl-3.5 border-l-2 border-stone-200">
+                                    <span class="font-semibold text-stone-800">Helpdesk &amp; Operational Troubleshooting:</span>
+                                    <em>Troubleshooting hardware</em>, OS, aplikasi <em>end-user</em>, <em>remote support</em>, serta alur dokumentasi penyelesaian tiket.
                                 </div>
                             </div>
                         </div>
 
-                        <div class="pt-3.5 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
-                            <span class="text-xs text-slate-500">Active Directory • Windows Admin • Helpdesk</span>
+                        <div class="pt-4 border-t border-stone-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                            <span class="text-xs text-stone-400">Active Directory • Windows Admin • Helpdesk</span>
                             <a href="https://ude.my/UC-dc64b772-eda3-4190-bf6c-567a6df74402" target="_blank" class="text-xs font-semibold text-blue-600 hover:underline whitespace-nowrap">
-                                Verifikasi Sertifikat ↗
+                                Verify Credential ↗
                             </a>
                         </div>
                     </div>
@@ -566,22 +645,23 @@
         </section>
 
         <!-- Pengalaman Kerja & Pendidikan -->
-        <section id="pengalaman" class="py-16 border-b border-slate-200">
-            <div class="grid grid-cols-1 md:grid-cols-12 gap-10">
-                
+        <section id="pengalaman" class="py-16 md:py-20 border-b border-stone-200/70">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-12">
+
                 <!-- Kolom Pengalaman Kerja -->
-                <div class="md:col-span-7 min-w-0 space-y-6">
+                <div class="md:col-span-7 min-w-0 space-y-7">
                     <div>
-                        <p class="text-xs uppercase tracking-wider text-blue-600 font-semibold">Rekam Jejak</p>
-                        <h2 class="text-2xl font-bold text-slate-900 mt-1">Pengalaman Kerja &amp; Operasional</h2>
+                        <p class="text-xs font-semibold text-blue-600 tracking-wide uppercase">Track Record</p>
+                        <h2 class="text-2xl font-bold text-stone-900 mt-1 tracking-tight">Pengalaman Kerja &amp; Operasional</h2>
                     </div>
 
-                    <div class="space-y-6 border-l-2 border-slate-200 pl-5">
+                    <div class="space-y-8 border-l border-stone-200 pl-6 ml-1.5">
                         <!-- Pengalaman 1 -->
                         <div class="relative">
-                            <span class="text-xs text-slate-500">Feb 2026 • PT Qupro Indonesia</span>
-                            <h3 class="text-base font-bold text-slate-900 mt-0.5">Koordinator Tim Fundraising — Event Sekolah Islam Madani Nurul Fikri Boarding School Lembang</h3>
-                            <ul class="mt-2 space-y-1.5 text-sm text-slate-600 list-disc pl-4 marker:text-slate-400">
+                            <span class="absolute -left-[29px] top-1.5 w-2.5 h-2.5 rounded-full bg-white border-2 border-blue-600"></span>
+                            <span class="text-xs font-medium text-stone-400">Feb 2026 • PT Qupro Indonesia</span>
+                            <h3 class="text-base font-bold text-stone-900 mt-1 leading-snug">Koordinator Tim Fundraising — Event Sekolah Islam Madani Nurul Fikri Boarding School Lembang</h3>
+                            <ul class="mt-2.5 space-y-1.5 text-sm text-stone-600 leading-relaxed list-disc pl-4 marker:text-stone-300">
                                 <li>Memimpin dan memberikan arahan (<em>briefing</em>) kepada tim relawan daerah (santri) terkait tata cara dan strategi penggalangan dana yang terstruktur di lapangan.</li>
                                 <li>Mengoordinasikan alur pergerakan tim relawan selama kegiatan berlangsung untuk memastikan proses berjalan tertib dan kondusif.</li>
                                 <li>Bertanggung jawab penuh atas rekapitulasi, penghitungan, dan pencatatan total donasi yang terkumpul secara teliti, akurat, dan transparan.</li>
@@ -589,10 +669,11 @@
                         </div>
 
                         <!-- Pengalaman 2 -->
-                        <div class="relative pt-2">
-                            <span class="text-xs text-slate-500">Sep 2025 • PT Qupro Indonesia</span>
-                            <h3 class="text-base font-bold text-slate-900 mt-0.5">Liaison Officer (LO) — Event HNI</h3>
-                            <ul class="mt-2 space-y-1.5 text-sm text-slate-600 list-disc pl-4 marker:text-slate-400">
+                        <div class="relative">
+                            <span class="absolute -left-[29px] top-1.5 w-2.5 h-2.5 rounded-full bg-white border-2 border-stone-300"></span>
+                            <span class="text-xs font-medium text-stone-400">Sep 2025 • PT Qupro Indonesia</span>
+                            <h3 class="text-base font-bold text-stone-900 mt-1 leading-snug">Liaison Officer (LO) — Event HNI</h3>
+                            <ul class="mt-2.5 space-y-1.5 text-sm text-stone-600 leading-relaxed list-disc pl-4 marker:text-stone-300">
                                 <li>Bertanggung jawab mendampingi dan mengoordinasikan jadwal <em>talent</em> utama (Cing Abdel) untuk memastikan seluruh agenda acara berjalan sesuai <em>rundown</em>.</li>
                                 <li>Menjadi narahubung utama yang menjaga kelancaran komunikasi antara <em>talent</em>, pihak penyelenggara acara, dan tim internal Qupro Indonesia.</li>
                                 <li>Menangani kebutuhan logistik lapangan dan merespons kendala secara cepat dan solutif (<em>on-site problem solving</em>).</li>
@@ -600,53 +681,54 @@
                         </div>
 
                         <!-- Pengalaman 3 -->
-                        <div class="relative pt-2">
-                            <span class="text-xs text-slate-500">Mar 2024 • Bank Saqu</span>
-                            <h3 class="text-base font-bold text-slate-900 mt-0.5">Verifikator — PT SEBELAS APRIL LIAN MIPRO</h3>
-                            <ul class="mt-2 space-y-1.5 text-sm text-slate-600 list-disc pl-4 marker:text-slate-400">
+                        <div class="relative">
+                            <span class="absolute -left-[29px] top-1.5 w-2.5 h-2.5 rounded-full bg-white border-2 border-stone-300"></span>
+                            <span class="text-xs font-medium text-stone-400">Mar 2024 • Bank Saqu</span>
+                            <h3 class="text-base font-bold text-stone-900 mt-1 leading-snug">Verifikator — PT SEBELAS APRIL LIAN MIPRO</h3>
+                            <ul class="mt-2.5 space-y-1.5 text-sm text-stone-600 leading-relaxed list-disc pl-4 marker:text-stone-300">
                                 <li>Mendampingi dan memandu calon nasabah secara langsung dalam proses registrasi serta verifikasi pembukaan rekening baru pada aplikasi digital Bank Saqu.</li>
                                 <li>Melakukan pendataan dan rekapitulasi identitas nasabah yang berhasil membuka rekening secara tertib untuk pendistribusian <em>voucher</em> belanja JakCloth.</li>
-                                <li>Menangani <em>follow-up</em> serta membantu penyelesaian kendala teknis aplikasi yang dialami nasabah saat proses pembukaan rekening berlangsung.</li>
+                                <li>Menangani <em>follow-up</em> serta membantu <em>troubleshooting</em> kendala teknis aplikasi yang dialami nasabah saat proses pembukaan rekening berlangsung.</li>
                             </ul>
                         </div>
                     </div>
                 </div>
 
                 <!-- Kolom Pendidikan -->
-                <div id="pendidikan" class="md:col-span-5 min-w-0 space-y-6 scroll-mt-20">
+                <div id="pendidikan" class="md:col-span-5 min-w-0 space-y-7 scroll-mt-20">
                     <div>
-                        <p class="text-xs uppercase tracking-wider text-blue-600 font-semibold">Akademik</p>
-                        <h2 class="text-2xl font-bold text-slate-900 mt-1">Pendidikan</h2>
+                        <p class="text-xs font-semibold text-blue-600 tracking-wide uppercase">Education</p>
+                        <h2 class="text-2xl font-bold text-stone-900 mt-1 tracking-tight">Pendidikan</h2>
                     </div>
 
                     <div class="space-y-4">
                         <!-- Universitas Pamulang -->
-                        <div class="bg-white p-5 rounded-lg border border-slate-200 flex items-center gap-4">
-                            <div class="w-12 h-12 rounded-lg bg-slate-50 border border-slate-200 p-1.5 flex-shrink-0 flex items-center justify-center overflow-hidden">
-                                <img src="logo-unpam.png" 
-                                     alt="Logo Universitas Pamulang" 
+                        <div class="bg-white p-5 rounded-2xl border border-stone-200/75 shadow-[0_2px_12px_-4px_rgba(0,0,0,0.04)] flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-stone-50 border border-stone-200/70 p-2 shrink-0 flex items-center justify-center overflow-hidden">
+                                <img src="logo-unpam.png"
+                                     alt="Logo Universitas Pamulang"
                                      class="w-full h-full object-contain"
                                      onerror="this.onerror=null; this.src='https://www.google.com/s2/favicons?domain=unpam.ac.id&sz=128';">
                             </div>
                             <div>
-                                <span class="text-xs text-slate-500">2022 – 2026</span>
-                                <h3 class="font-bold text-slate-900 text-base mt-0.5">Universitas Pamulang</h3>
-                                <p class="text-sm text-slate-600 mt-0.5">S1 — Sistem Informasi (IPK 3.58)</p>
+                                <span class="text-xs font-medium text-stone-400">2022 – 2026</span>
+                                <h3 class="font-bold text-stone-900 text-base mt-0.5">Universitas Pamulang</h3>
+                                <p class="text-sm text-stone-600 mt-0.5">S1 — Sistem Informasi (IPK 3.58)</p>
                             </div>
                         </div>
 
                         <!-- SMK Al Hidayah 1 Jakarta -->
-                        <div class="bg-white p-5 rounded-lg border border-slate-200 flex items-center gap-4">
-                            <div class="w-12 h-12 rounded-lg bg-slate-50 border border-slate-200 p-1.5 flex-shrink-0 flex items-center justify-center overflow-hidden">
-                                <img src="logo-alhidayah.png" 
-                                     alt="Logo SMK Al Hidayah 1 Jakarta" 
+                        <div class="bg-white p-5 rounded-2xl border border-stone-200/75 shadow-[0_2px_12px_-4px_rgba(0,0,0,0.04)] flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-stone-50 border border-stone-200/70 p-2 shrink-0 flex items-center justify-center overflow-hidden">
+                                <img src="logo-alhidayah.png"
+                                     alt="Logo SMK Al Hidayah 1 Jakarta"
                                      class="w-full h-full object-contain"
                                      onerror="this.onerror=null; this.src='https://www.google.com/s2/favicons?domain=smkalhidayah1jakarta.sch.id&sz=128';">
                             </div>
                             <div>
-                                <span class="text-xs text-slate-500">2019 – 2022</span>
-                                <h3 class="font-bold text-slate-900 text-base mt-0.5">SMK Al Hidayah 1 Jakarta</h3>
-                                <p class="text-sm text-slate-600 mt-0.5">Teknik Komputer dan Jaringan (TKJ)</p>
+                                <span class="text-xs font-medium text-stone-400">2019 – 2022</span>
+                                <h3 class="font-bold text-stone-900 text-base mt-0.5">SMK Al Hidayah 1 Jakarta</h3>
+                                <p class="text-sm text-stone-600 mt-0.5">Teknik Komputer dan Jaringan (TKJ)</p>
                             </div>
                         </div>
                     </div>
@@ -656,18 +738,18 @@
         </section>
 
         <!-- Kontak -->
-        <section id="kontak" class="pt-16 pb-24 md:pb-16">
-            <div class="bg-slate-900 text-white rounded-xl p-8 md:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
-                <div class="space-y-2">
-                    <p class="text-xs uppercase tracking-wider text-blue-400">Kontak &amp; Ketersediaan</p>
-                    <h2 class="text-2xl font-bold">Siap berkontribusi untuk tim IT perusahaan Anda.</h2>
-                    <p class="text-sm text-slate-300">Domisili: Depok / Jakarta Selatan • Tersedia untuk posisi IT Support, System Administration, IT Infrastructure, &amp; IT Audit Support.</p>
+        <section id="kontak" class="pt-16 pb-24 md:pb-20">
+            <div class="bg-stone-900 text-white rounded-3xl p-8 md:p-11 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 shadow-[0_16px_40px_-16px_rgba(0,0,0,0.25)]">
+                <div class="space-y-2 max-w-xl">
+                    <p class="text-xs font-semibold uppercase tracking-wider text-blue-400">Contact &amp; Availability</p>
+                    <h2 class="text-2xl font-bold tracking-tight">Siap berkontribusi untuk tim IT perusahaan Anda.</h2>
+                    <p class="text-sm text-stone-300 leading-relaxed">Domisili: Depok / Jakarta Selatan • Tersedia untuk posisi IT Support, System Administration, IT Infrastructure, &amp; IT Audit Support.</p>
                 </div>
-                <div class="flex flex-wrap gap-3">
-                    <a href="mailto:aldirmdhnn2@gmail.com" class="bg-white text-slate-900 text-sm font-semibold px-5 py-2.5 rounded-md hover:bg-slate-100 transition">
+                <div class="flex flex-wrap gap-3 shrink-0">
+                    <a href="mailto:aldirmdhnn2@gmail.com" class="bg-white text-stone-900 text-sm font-semibold px-5 py-2.5 rounded-xl hover:bg-stone-100 transition">
                         Kirim Email
                     </a>
-                    <a href="https://wa.me/6289630748375" target="_blank" class="bg-blue-600 text-white text-sm font-semibold px-5 py-2.5 rounded-md hover:bg-blue-500 transition">
+                    <a href="https://wa.me/6289630748375" target="_blank" class="bg-blue-600 text-white text-sm font-semibold px-5 py-2.5 rounded-xl hover:bg-blue-500 transition">
                         WhatsApp
                     </a>
                 </div>
@@ -677,7 +759,7 @@
     </main>
 
     <!-- Navigasi Bawah Khusus Layar HP (Mobile Bottom Bar - 6 Menu Lengkap) -->
-    <nav class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 backdrop-blur-md border-t border-slate-200 px-2 py-2.5 flex justify-around items-center text-[11px] font-medium text-slate-600 shadow-lg">
+    <nav class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 backdrop-blur-md border-t border-stone-200/80 px-2 py-2.5 flex justify-around items-center text-[11px] font-medium text-stone-600 shadow-lg">
         <a href="#tentang" class="hover:text-blue-600 transition">Profil</a>
         <a href="#keahlian" class="hover:text-blue-600 transition">Keahlian</a>
         <a href="#proyek" class="hover:text-blue-600 transition">Proyek</a>
@@ -687,11 +769,11 @@
     </nav>
 
     <!-- Lightbox Modal untuk Zoom Gambar & Slider Sertifikat -->
-    <div id="lightbox" class="fixed inset-0 z-50 hidden bg-slate-900/90 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeLightbox()">
+    <div id="lightbox" class="fixed inset-0 z-50 hidden bg-stone-950/90 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeLightbox()">
         <div class="relative max-w-4xl w-full flex flex-col items-center" onclick="event.stopPropagation()">
             <div class="w-full flex justify-between items-center text-white mb-3 px-1">
                 <span id="lightbox-caption" class="text-sm font-medium"></span>
-                <button onclick="closeLightbox()" class="text-xs bg-white/10 hover:bg-white/20 px-3 py-1.5 rounded text-white transition">
+                <button onclick="closeLightbox()" class="text-xs bg-white/10 hover:bg-white/20 px-3 py-1.5 rounded-lg text-white transition">
                     Tutup [ESC]
                 </button>
             </div>
@@ -701,7 +783,7 @@
                     &#10094;
                 </button>
 
-                <img id="lightbox-img" src="" alt="Preview" class="max-h-[82vh] w-auto rounded-lg shadow-2xl border border-slate-700 bg-white">
+                <img id="lightbox-img" src="" alt="Preview" class="max-h-[82vh] w-auto rounded-xl shadow-2xl border border-stone-700 bg-white">
 
                 <button id="lightbox-next" type="button" onclick="navigateLightbox(1)" class="hidden absolute right-2 sm:-right-12 z-10 w-10 h-10 rounded-full bg-white/15 hover:bg-white/30 text-white items-center justify-center text-lg transition shadow-lg">
                     &#10095;
@@ -784,7 +866,7 @@
                 imgEl.setAttribute('data-orig-src', origSrc);
                 imgEl.src = 'img/' + origSrc;
             } else {
-                imgEl.src = 'https://placehold.co/600x400/f1f5f9/475569?text=' + (fallbackLabel || 'Sertifikat');
+                imgEl.src = 'https://placehold.co/600x400/f5f5f4/57534e?text=' + (fallbackLabel || 'Sertifikat');
             }
         }
 
